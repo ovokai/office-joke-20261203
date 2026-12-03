@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-pucuys-one-line-office-joke-laugh-off-6a6d93c1",
+  "phase": "dev",
+  "bundle_sha256": "52d02d6a5e757bf2a30debcb362a759dcec7fc1fa319d9d17014bb59da2499ef",
+  "dataset_sha256": null,
+  "harness_version": "harness@84cb7327425d573754bb8fdbba2b37490baf0a8ecc02dda7dc916369b4d2201a node v26.13.1",
+  "scorer_version": "scorer@ced0c70a718b2e4a48985e043023fa8ac35bf6fd8e79ede3702791c4183bb03c program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "6fc8e0c160f66c5ac4c4cd2a847f4b01ec4e70b2554038bb9449377b7aab584c",
+      "size": 80544
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "0eccad1691c7f7970cf1e0134efb634d0814d5d8d5bdcaa34395ccfac8526297",
+      "size": 48228636
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "e24d6b2c9e573f81a8a0851dd83e11984a81c948263d06eeb723e407dbee0c13",
+      "size": 26700
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "738e83915de33165b0ff5cffeb50fa463b28f636c789d9575d916234f5d340bb",
+      "size": 21914
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "b86d311a73208fada695568d09ea3e4a2b16538a934f5e3bf0d05bc5e5e07c5a",
+      "size": 21914
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "e98e7f4fd4fa2f3b45e7895da979a732c79edf337114d782ad4c7aebc622a2fb",
+      "size": 3415651
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "f6eca6f7219810db85bd43f133eabb2ce9eecb77dca72b92a68b87e011856025",
+      "size": 85
+    }
+  ]
+}
